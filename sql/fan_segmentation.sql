@@ -66,7 +66,7 @@ ORDER BY total_fans DESC
 LIMIT 10;
 
 
--- Promoters, Passives, and Detractors across the fanbase
+-- NPS categories across the fanbase
 SELECT
     nps_category,
     COUNT(*) AS total_fans,
