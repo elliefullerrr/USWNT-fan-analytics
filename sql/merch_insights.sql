@@ -1,8 +1,6 @@
--- ============================================================
 -- USWNT Fan Analytics | Merchandise Insights
 -- Description: Analyzes merch revenue across product categories,
 --              players, purchase channels, and fan segments
--- ============================================================
 
 
 -- Merch numbers across all transactions

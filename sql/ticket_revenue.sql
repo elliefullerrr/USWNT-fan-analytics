@@ -1,8 +1,6 @@
--- ============================================================
 -- USWNT Fan Analytics | Ticket Revenue Analysis
 -- Description: Analyzes ticket revenue across matches,
 --              segments, purchase behavior, and channels
--- ============================================================
 
 
 -- Ticket revenue across all matches

@@ -1,8 +1,6 @@
--- ============================================================
 -- USWNT Fan Analytics | Social Media Performance
 -- Description: Analyzes social engagement across platforms,
 --              post types, and competition stages
--- ============================================================
 
 
 -- Social numbers across all platforms and posts

@@ -1,8 +1,6 @@
--- ============================================================
 -- USWNT Fan Analytics | Fan Segmentation Analysis
 -- Description: Breaks down the fanbase by demographics,
 --              segment, NPS, and engagement preferences
--- ============================================================
 
 
 -- Total fanbase

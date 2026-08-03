@@ -1,8 +1,6 @@
--- ============================================================
 -- USWNT Fan Analytics | Email Campaign Performance
 -- Description: Analyzes email engagement across campaigns,
 --              device types, and fan segments
--- ============================================================
 
 
 -- Email metrics across all campaigns
