@@ -30,3 +30,13 @@ Synthetic dataset modeled after real USWNT match data (2023–2024), including t
 ---
 
 ## Project Structure
+- data/ : Raw dataset files
+- sql/ : SQL scripts and queries
+- python/ : Python analysis scripts
+- dashboards/ : PowerBI files
+- README.md
+
+---
+
+## Author
+Ellie Fuller | [LinkedIn](https://www.linkedin.com/in/elliefuller/) | elliesfuller@gmail.com
