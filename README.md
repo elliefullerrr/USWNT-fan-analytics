@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/uswnt_logo.png" alt="USWNT Logo" width="150" />
+</p>
+
 # USWNT Fan Analytics Project
 
 ## Overview
